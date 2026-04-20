@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PaymentActivity"
+    android:orientation="vertical"
+    android:background="@color/black">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Lipa Na Mpesa"
+    android:textSize="40sp"
+    android:textAlignment="center"
+    android:textColor="#15B107"
+    android:textStyle="bold"
+    android:layout_marginTop="20dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/txt_product_name"
+        android:text="Product Name"
+        android:textStyle="bold"
+        android:textColor="#00BCD4"
+        android:textAlignment="center"
+        android:textSize="25dp"/>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/txt_product_photo"
+        android:scaleType="fitCenter"/>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/txt_product_description"
+        android:text="Product Description"
+        android:textAlignment="center"
+        android:textColor="#00BCD4"
+        android:textSize="20dp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/txt_product_cost"
+        android:text="Ksh 500"
+        android:textAlignment="center"
+        android:textColor="#00BCD4"
+        android:textSize="20dp"
+        android:textStyle="bold"/>
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/edt_phone"
+        android:hint="254...."
+        android:textColor="#00BCD4"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:textColorHint="#00BCD4"
+        android:padding="10dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/pay"
+        android:text="Pay Now"
+        android:textStyle="bold"
+        android:backgroundTint="#15B107"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
